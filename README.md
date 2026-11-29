@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,50:0F4C5C,100:087E6B&height=210&section=header&text=Sahil%20Kumar%20Chaudhary&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=Full-Stack%20Mobile%2C%20Applied%20AI%20%26%20Cybersecurity%20Engineer&descSize=16&descAlignY=58&animation=fadeIn" width="100%" alt="Sahil Kumar Chaudhary Banner" />
 
 <a href="https://github.com/Sahil-Kumar-Chaudhary">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=14B8A6&center=true&vCenter=true&width=880&lines=B.Tech+CSE+%40+Lovely+Professional+University+(2023%E2%80%932027);Agentic+Full-Stack+Engineering+with+Google+Antigravity;Kotlin+%E2%80%A2+Jetpack+Compose+%E2%80%A2+Flutter+%E2%80%A2+Next.js+%E2%80%A2+RAG+%2F+LLMs;Red+Hat+Linux%2C+Fortinet+NSE+3+%26+Cybersecurity+Enthusiast" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=14B8A6&center=true&vCenter=true&width=880&lines=B.Tech+CSE+%40+Lovely+Professional+University+(2023%E2%80%932027);Android%2C+Flutter%2C+Next.js+%26+Cloud+Systems+Engineer;Kotlin+%E2%80%A2+Jetpack+Compose+%E2%80%A2+Flutter+%E2%80%A2+Next.js+%E2%80%A2+RAG+%2F+LLMs;Red+Hat+Linux%2C+Fortinet+NSE+3+%26+Cybersecurity+Enthusiast" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -11,7 +11,7 @@
 [![Portfolio](https://img.shields.io/badge/Portfolio-sahil--kumar--chaudhary.vercel.app-087E6B?style=for-the-badge&logo=vercel&logoColor=white)](https://sahil-kumar-chaudhary.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sahil-kumar-chaudhary)
 [![Email](https://img.shields.io/badge/Email-sahilku707%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sahilku707@gmail.com)
-[![Workflow](https://img.shields.io/badge/Built%20With-Google%20Antigravity-1E293B?style=for-the-badge&logo=googlegemini&logoColor=38BDF8)](#-engineering-with-google-antigravity)
+[![Projects](https://img.shields.io/badge/Featured-Projects-1E293B?style=for-the-badge&logo=github&logoColor=white)](#-flagship-mobile-full-stack--ai-projects)
 ![Profile Views](https://komarev.com/ghpvc/?username=Sahil-Kumar-Chaudhary&label=Profile%20Views&color=0F4C5C&style=for-the-badge)
 
 </div>
@@ -27,20 +27,20 @@ My work spans **native Android (Kotlin & Jetpack Compose)**, **cross-platform Fl
 - 🎓 **Education:** B.Tech in Computer Science & Engineering, Lovely Professional University *(2023–2027)*
 - 🛡️ **Security & Systems:** Red Hat System Administration (`RH124` & `RH134`), Fortinet `NSE 3` & `FCF`, Cisco Cyber Threat Management
 - 🚀 **Hackathons & Impact:** Smart India Hackathon 2026 builder (`SIH26092` — **JANSAARTHI AI**)
-- ⚡ **Engineering Approach:** AI-native, agentic full-stack development powered by **Google Antigravity**
+- ⚡ **Engineering Approach:** Clean MVVM/REST architecture, test-driven reliability, security hardening & live cloud delivery
 
 ---
 
-## 🤖 Engineering with Google Antigravity
+## ⚡ Engineering Focus & Architecture Practices
 
-Every modern project in my portfolio—from system architecture and database migrations to multi-suite automated testing and cloud releases—is built using **Google Antigravity** as an **agentic engineering workflow**:
+Every project in my portfolio is built with an emphasis on **clean architecture, automated verification, security hardening, and production cloud deployment**:
 
-| Engineering Phase | How I Leverage Antigravity | Verified Outcome |
+| Engineering Pillar | Core Practices | Proven Outcomes |
 | :--- | :--- | :--- |
-| **Architecture & Spec Design** | Co-designing clean MVVM mobile clients, REST contracts, and canonical MongoDB/PostgreSQL schemas | Multi-portal RBAC, offline-first sync, & hybrid RAG pipelines |
-| **Rapid Full-Stack Delivery** | Building end-to-end Android (Compose), Flutter, Java, Node.js, and Next.js features in parallel | Production APKs, live Vercel/Render services, & clean Git history |
-| **Test-First Verification** | Generating and running unit, integration, API, and hardware/emulator UI test suites | **88/88** (MediCart), **117/117** (QuickKart), **61/61** (JANSAARTHI), **58+** (HostelCare) |
-| **Security & Release Hardening** | Auditing auth flows (`AES-256` Keystore, `tokenVersion` revocation, anti-enumeration OTP, OOD guards) | Production-ready releases with sanitized logs & zero secret leaks |
+| **Architecture & System Design** | Clean MVVM mobile clients, modular REST contracts, and canonical MongoDB/PostgreSQL schemas | Multi-portal RBAC, offline-first sync, & hybrid RAG pipelines |
+| **Full-Stack & Mobile Delivery** | Building end-to-end Android (Compose), Flutter, Java, Node.js, and Next.js applications | Signed APKs, live Vercel/Render services, & clean Git history |
+| **Automated Testing & QA** | Comprehensive unit, integration, API, and hardware/emulator verification suites | **88/88** (MediCart), **117/117** (QuickKart), **61/61** (JANSAARTHI), **58+** (HostelCare) |
+| **Security & Release Hardening** | Hardware Keystore (`AES-256`), `tokenVersion` revocation, anti-enumeration OTP, & OOD guards | Production-ready releases with sanitized logs & zero secret leaks |
 
 ---
 
@@ -130,7 +130,7 @@ Every modern project in my portfolio—from system architecture and database mig
 
 </div>
 
-- **AI & Agentic Tooling:** Google Antigravity, FastEmbed (ONNX), Google Gemini API, Groq Cloud, OpenRouter, Prompt & RAG Engineering
+- **Applied AI & RAG Stack:** FastEmbed (ONNX), Vector Embeddings & Hybrid Search, Google Gemini API, Groq Cloud, OpenRouter
 - **Cybersecurity & Pentesting Tools:** Burp Suite, Wireshark, Nmap, Metasploit, Gobuster, TheHarvester, OSINT, TryHackMe, Hack The Box
 - **Mobile Engineering:** Jetpack Compose (Material 3), MVVM, StateFlow/Coroutines, Room DB, WorkManager, Retrofit/OkHttp, Riverpod, EncryptedSharedPreferences
 
